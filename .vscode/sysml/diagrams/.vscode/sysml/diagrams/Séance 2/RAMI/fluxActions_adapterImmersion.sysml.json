@@ -1,0 +1,132 @@
+{
+  "version": 9,
+  "structuredDefaults": "inherited",
+  "anchors": {
+    "fluxActions_adapterImmersion::AdapterImmersion": {
+      "gv": {
+        "gvViews": {
+          "group": {
+            "layout": {
+              "fluxActions_adapterImmersion::AdapterImmersion::immersionConfirmee": {
+                "x": 8,
+                "y": 8,
+                "parentKey": null,
+                "collapsedW": 143,
+                "collapsedH": 58
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::flottabiliteSuffisante": {
+                "x": 184,
+                "y": 8,
+                "parentKey": null,
+                "collapsedW": 171,
+                "collapsedH": 58
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::batterieFaible": {
+                "x": 392,
+                "y": 8,
+                "parentKey": null,
+                "collapsedW": 116,
+                "collapsedH": 58
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::solSecAtteint": {
+                "x": 8,
+                "y": 98,
+                "parentKey": null,
+                "collapsedW": 109,
+                "collapsedH": 58
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::detecterEau": {
+                "x": 152,
+                "y": 98,
+                "parentKey": null,
+                "collapsedW": 104,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::confirmerImmersion": {
+                "x": 288,
+                "y": 98,
+                "parentKey": null,
+                "collapsedW": 143,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::ignorerFausseAlerte": {
+                "x": 464,
+                "y": 98,
+                "parentKey": null,
+                "collapsedW": 150,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::protegerElectronique": {
+                "x": 8,
+                "y": 202,
+                "parentKey": null,
+                "collapsedW": 157,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::gonfler": {
+                "x": 200,
+                "y": 202,
+                "parentKey": null,
+                "collapsedW": 104,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::gererEchecFlottabilite": {
+                "x": 336,
+                "y": 202,
+                "parentKey": null,
+                "collapsedW": 171,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::stabiliser": {
+                "x": 8,
+                "y": 306,
+                "parentKey": null,
+                "collapsedW": 104,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::informerTelepilote": {
+                "x": 144,
+                "y": 306,
+                "parentKey": null,
+                "collapsedW": 143,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::naviguerSurface": {
+                "x": 320,
+                "y": 306,
+                "parentKey": null,
+                "collapsedW": 123,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::rejoindreRive": {
+                "x": 480,
+                "y": 306,
+                "parentKey": null,
+                "collapsedW": 109,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::revenirModeTerrestre": {
+                "x": 8,
+                "y": 410,
+                "parentKey": null,
+                "collapsedW": 157,
+                "collapsedH": 72
+              },
+              "fluxActions_adapterImmersion::AdapterImmersion::#DocCommentMember:1": {
+                "x": 200,
+                "y": 410,
+                "parentKey": null,
+                "collapsedW": 280,
+                "collapsedH": 54
+              }
+            },
+            "ports": {},
+            "edgeRoutes": {},
+            "edgeAnchors": {},
+            "edgeGeometry": {}
+          }
+        }
+      }
+    }
+  }
+}

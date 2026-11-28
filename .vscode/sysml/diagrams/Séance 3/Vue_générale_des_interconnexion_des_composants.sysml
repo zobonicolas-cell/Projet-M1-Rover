@@ -1,7 +1,5 @@
 package materiel_ROVLibre {
 
-    private import contexte_ROVLibre::definitions::*;
-
     // ===== Composants élémentaires du rover =====
     part def ChassisEtanche;
     part def Motoreducteur;
@@ -109,7 +107,7 @@ package materiel_ROVLibre {
     }
 
     // ===== Système complet : rover + relais radio + station =====
-    part def ArchitectureMaterielROVLibre :> ROVLibre {
+    part def ArchitectureMaterielROVLibre {
         part rover : RoverMateriel;
         part relais : RelaisRadio;
         part station : StationMateriel;

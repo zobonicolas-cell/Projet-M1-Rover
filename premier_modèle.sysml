@@ -1,4 +1,6 @@
 package MonPremierModele {
+private import ScalarValues::*;
+
 // Définition d'un système simple (ex: un système de commande de vélo)
 part def SystemeVelocommande {
 attribute poids : Real;
